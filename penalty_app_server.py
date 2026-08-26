@@ -696,6 +696,18 @@ EMBEDDED_MATCHES = [
                 ("Switzerland","Barnetta","missed"),("Ukraine","Milevskyi","scored"),
                 ("Switzerland","Cabanas","saved"),("Ukraine","Rebrov","scored"),
                 ("Ukraine","Husiev","scored")]),
+    dict(match_id="AC2023_QF_QAT_UZB", competition="AFC Asian Cup 2023", stage="Quarter-final",
+         date="3 February 2024", venue="Al Bayt Stadium, Al Khor, Qatar",
+         home="Qatar", away="Uzbekistan", ft="1-1", so="3-2", winner="Qatar",
+         gk_home="Meshaal Barsham (Qatar)", gk_away="Utkir Yusupov (Uzbekistan)",
+         note_extra="Meshaal Barsham saved three penalties in the shootout.",
+         goals=[(27,"Qatar","Hassan Al-Haydos","deflected shot, assisted by Almoez Ali"),
+                (59,"Uzbekistan","Odiljon Hamrobekov","lethal shot on the counterattack")],
+         shoot=[("Qatar","Akram Afif","scored"),("Uzbekistan","Otabek Shukurov","saved"),
+                ("Qatar","Almoez Ali","missed"),("Uzbekistan","Rustamjon Ashurmatov","saved"),
+                ("Qatar","Almahdi Ali Mukhtar","scored"),("Uzbekistan","Shakhboz Umarov","saved"),
+                ("Qatar","Sultan Al-Brake","scored"),("Uzbekistan","Zafarmurod Abdirakhmatov","scored"),
+                ("Qatar","Pedro Miguel","missed"),("Uzbekistan","Jaloliddin Masharipov","scored")]),
 ]
 
 def _embedded_by_id():
