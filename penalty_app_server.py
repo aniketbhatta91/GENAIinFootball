@@ -589,28 +589,148 @@ EMBEDDED_MATCHES = [
                 ("Liverpool","Souness","scored"),("Roma","Righetti","scored"),
                 ("Liverpool","Rush","scored"),("Roma","Graziani","missed"),
                 ("Liverpool","Kennedy","scored")]),
+    dict(match_id="FACUP2005_F_ARS_MUN", competition="FA Cup 2005 (England)", stage="Final",
+         date="21 May 2005", venue="Millennium Stadium, Cardiff, Wales",
+         home="Arsenal", away="Manchester United", ft="0-0", so="5-4", winner="Arsenal",
+         gk_home="Jens Lehmann (Arsenal)", gk_away="Roy Carroll (Manchester United)",
+         goals=[],
+         shoot=[("Manchester United","van Nistelrooy","scored"),("Arsenal","Lauren","scored"),
+                ("Manchester United","Scholes","saved"),("Arsenal","Ljungberg","scored"),
+                ("Manchester United","Ronaldo","scored"),("Arsenal","van Persie","scored"),
+                ("Manchester United","Rooney","scored"),("Arsenal","Cole","scored"),
+                ("Manchester United","Keane","scored"),("Arsenal","Vieira","scored")]),
+    dict(match_id="FACUP2006_F_LIV_WHU", competition="FA Cup 2006 (England)", stage="Final",
+         date="13 May 2006", venue="Millennium Stadium, Cardiff, Wales",
+         home="Liverpool", away="West Ham United", ft="3-3", so="3-1", winner="Liverpool",
+         gk_home="Pepe Reina (Liverpool)", gk_away="Shaka Hislop (West Ham United)",
+         goals=[],
+         shoot=[("Liverpool","Hamann","scored"),("West Ham United","Zamora","saved"),
+                ("Liverpool","Hyypia","saved"),("West Ham United","Sheringham","scored"),
+                ("Liverpool","Gerrard","scored"),("West Ham United","Konchesky","saved"),
+                ("Liverpool","Riise","scored"),("West Ham United","Ferdinand","saved")]),
+    dict(match_id="EFLCUP2016_F_MCI_LIV", competition="EFL Cup 2016 (England)", stage="Final",
+         date="28 February 2016", venue="Wembley Stadium, London, England",
+         home="Manchester City", away="Liverpool", ft="1-1", so="3-1", winner="Manchester City",
+         gk_home="Willy Caballero (Manchester City)", gk_away="Simon Mignolet (Liverpool)",
+         goals=[],
+         shoot=[("Liverpool","Milner","scored"),("Manchester City","Fernandinho","scored"),
+                ("Liverpool","Coutinho","saved"),("Manchester City","Agüero","scored"),
+                ("Liverpool","Lallana","saved"),("Manchester City","Touré","scored"),
+                ("Liverpool","Lucas","saved")]),
+    dict(match_id="SUPERCOPA2020_F_RMA_ATM", competition="Supercopa de España 2020 (Spain)", stage="Final",
+         date="12 January 2020", venue="King Abdullah Sports City, Jeddah, Saudi Arabia",
+         home="Real Madrid", away="Atlético Madrid", ft="0-0", so="4-1", winner="Real Madrid",
+         gk_home="Thibaut Courtois (Real Madrid)", gk_away="Jan Oblak (Atlético Madrid)",
+         goals=[],
+         shoot=[("Atlético Madrid","Llorente","scored"),("Real Madrid","Lucas Vázquez","scored"),
+                ("Atlético Madrid","Saúl","saved"),("Real Madrid","Modrić","scored"),
+                ("Atlético Madrid","Correa","saved"),("Real Madrid","Rodrygo","scored"),
+                ("Atlético Madrid","Vitolo","saved"),("Real Madrid","Ramos","scored")]),
+    dict(match_id="OLY2016_F_BRA_GER", competition="Olympic Games 2016 (Men)", stage="Final",
+         date="20 August 2016", venue="Maracanã, Rio de Janeiro, Brazil",
+         home="Brazil", away="Germany", ft="1-1", so="5-4", winner="Brazil",
+         gk_home="Weverton (Brazil)", gk_away="Timo Horn (Germany)",
+         goals=[(27,"Brazil","Neymar","free kick"),(59,"Germany","Maximilian Meyer","finish")],
+         shoot=[("Germany","Rudy","scored"),("Brazil","Renato Augusto","scored"),
+                ("Germany","Meyer","scored"),("Brazil","Marquinhos","scored"),
+                ("Germany","Süle","scored"),("Brazil","Rafinha","scored"),
+                ("Germany","Gnabry","scored"),("Brazil","Luan","scored"),
+                ("Germany","Petersen","saved"),("Brazil","Neymar","scored")]),
+    dict(match_id="WWC2011_F_JPN_USA", competition="FIFA Women's World Cup 2011", stage="Final",
+         date="17 July 2011", venue="Commerzbank-Arena, Frankfurt, Germany",
+         home="Japan", away="United States", ft="2-2", so="3-1", winner="Japan",
+         gk_home="Ayumi Kaihori (Japan)", gk_away="Hope Solo (United States)",
+         goals=[],
+         shoot=[("United States","Boxx","saved"),("Japan","Miyama","scored"),
+                ("United States","Lloyd","missed"),("Japan","Nagasato","saved"),
+                ("United States","Heath","saved"),("Japan","Sakaguchi","scored"),
+                ("United States","Wambach","scored"),("Japan","Kumagai","scored")]),
+    dict(match_id="WC2022_QF_NED_ARG", competition="FIFA World Cup 2022", stage="Quarter-final",
+         date="9 December 2022", venue="Lusail Stadium, Lusail, Qatar",
+         home="Netherlands", away="Argentina", ft="2-2", so="3-4", winner="Argentina",
+         gk_home="Andries Noppert (Netherlands)", gk_away="Emiliano Martínez (Argentina)",
+         goals=[(35,"Argentina","Nahuel Molina","finish"),(73,"Argentina","Lionel Messi","penalty"),
+                (83,"Netherlands","Wout Weghorst","header"),(90,"Netherlands","Wout Weghorst","finish")],
+         shoot=[("Netherlands","Van Dijk","saved"),("Argentina","Messi","scored"),
+                ("Netherlands","Berghuis","saved"),("Argentina","Paredes","scored"),
+                ("Netherlands","Koopmeiners","scored"),("Argentina","Montiel","missed"),
+                ("Netherlands","Weghorst","scored"),("Argentina","Enzo Fernández","scored"),
+                ("Netherlands","Wijnaldum","scored"),("Argentina","Lautaro Martínez","scored")]),
+    dict(match_id="WC2014_R16_BRA_CHI", competition="FIFA World Cup 2014", stage="Round of 16",
+         date="28 June 2014", venue="Estádio Mineirão, Belo Horizonte, Brazil",
+         home="Brazil", away="Chile", ft="1-1", so="3-2", winner="Brazil",
+         gk_home="Júlio César (Brazil)", gk_away="Claudio Bravo (Chile)",
+         goals=[(18,"Brazil","David Luiz","finish"),(32,"Chile","Alexis Sánchez","finish")],
+         shoot=[("Brazil","David Luiz","scored"),("Chile","Pinilla","saved"),
+                ("Brazil","Willian","saved"),("Chile","Sánchez","saved"),
+                ("Brazil","Marcelo","scored"),("Chile","Aránguiz","scored"),
+                ("Brazil","Neymar","scored"),("Chile","Díaz","scored"),
+                ("Chile","Jara","missed")]),
+    dict(match_id="WC2014_R16_CRC_GRE", competition="FIFA World Cup 2014", stage="Round of 16",
+         date="29 June 2014", venue="Arena Pernambuco, Recife, Brazil",
+         home="Costa Rica", away="Greece", ft="1-1", so="5-3", winner="Costa Rica",
+         gk_home="Keylor Navas (Costa Rica)", gk_away="Panagiotis Glykos (Greece)",
+         goals=[(52,"Costa Rica","Bryan Ruiz","finish"),(91,"Greece","Sokratis Papastathopoulos","finish")],
+         shoot=[("Greece","Mitroglou","scored"),("Costa Rica","Borges","scored"),
+                ("Greece","Holebas","scored"),("Costa Rica","Ruiz","scored"),
+                ("Greece","Gekas","saved"),("Costa Rica","González","scored"),
+                ("Greece","Salpingidis","scored"),("Costa Rica","Bolaños","scored"),
+                ("Costa Rica","Umaña","scored")]),
+    dict(match_id="WC2010_R16_PAR_JPN", competition="FIFA World Cup 2010", stage="Round of 16",
+         date="29 June 2010", venue="Loftus Versfeld Stadium, Pretoria, South Africa",
+         home="Paraguay", away="Japan", ft="0-0", so="5-3", winner="Paraguay",
+         gk_home="Justo Villar (Paraguay)", gk_away="Eiji Kawashima (Japan)",
+         goals=[],
+         shoot=[("Japan","Endo","scored"),("Paraguay","Barreto","scored"),
+                ("Japan","Hasebe","scored"),("Paraguay","Barrios","scored"),
+                ("Japan","Komano","missed"),("Paraguay","Riveros","scored"),
+                ("Japan","Honda","scored"),("Paraguay","Valdez","scored"),
+                ("Paraguay","Cardozo","scored")]),
+    dict(match_id="WC2006_R16_SUI_UKR", competition="FIFA World Cup 2006", stage="Round of 16",
+         date="26 June 2006", venue="Fritz-Walter-Stadion, Kaiserslautern, Germany",
+         home="Switzerland", away="Ukraine", ft="0-0", so="0-3", winner="Ukraine",
+         gk_home="Pascal Zuberbühler (Switzerland)", gk_away="Oleksandr Shovkovskyi (Ukraine)",
+         note_extra="Switzerland were eliminated without conceding a single shootout goal.",
+         goals=[],
+         shoot=[("Switzerland","Streller","saved"),("Ukraine","Shevchenko","saved"),
+                ("Switzerland","Barnetta","missed"),("Ukraine","Milevskyi","scored"),
+                ("Switzerland","Cabanas","saved"),("Ukraine","Rebrov","scored"),
+                ("Ukraine","Husiev","scored")]),
 ]
 
 def _embedded_by_id():
     return {m["match_id"]: m for m in EMBEDDED_MATCHES}
 
-_EMB_ATT = ["{p} drives forward and forces a fine save from {gk2}.",
- "{p} shows real composure to control on the turn and shoot just wide.",
+_EMB_ATT = ["{p} drives at the defence and forces a fine low save from {gk2}.",
+ "{p} shows real composure to control on the turn and shoots just wide.",
  "{p} stays calm under pressure and threads a clever pass through the lines.",
  "{p} curls an effort narrowly over the bar from 20 yards.",
- "{p} beats his man with a confident touch and wins a corner.",
+ "{p} beats his man with a confident touch and wins a corner for {team}.",
  "{p} looks assured on the ball, dictating the tempo for {team}.",
  "{p} strikes cleanly and {gk2} has to tip it over — excellent technique.",
- "{p} stands over a free kick and bends it inches wide — dead-ball composure on show."]
+ "{p} stands over a free kick and bends it inches wide — dead-ball composure on show.",
+ "{p} exchanges a slick one-two and slides a shot just past the far post.",
+ "{p} takes it down calmly in the box and forces {gk2} into a sharp stop.",
+ "{p} steps up and dispatches a penalty-box chance with real conviction.",
+ "{p} keeps his head in a crowded area and picks out the killer pass.",
+ "{p} unleashes a dipping strike that {gk2} does well to parry clear.",
+ "{p} glides past two challenges and tests {gk2} at the near post."]
 _EMB_NEU = ["{p} wins a header in midfield and sets {team} away.",
  "{p} tracks back well to break up the attack.",
  "{p} makes a strong, clean tackle to regain possession.",
  "{p} is fouled just outside the area and wins a free kick.",
- "{p} keeps possession under pressure near the touchline."]
+ "{p} keeps possession under pressure near the touchline.",
+ "{p} switches the play with a composed cross-field ball.",
+ "{p} presses hard and forces a hurried clearance.",
+ "{p} shields the ball and draws a foul to relieve the pressure.",
+ "{p} steps in front of his marker to intercept and start a move."]
 _EMB_NEG = ["{p} looks nervous there, giving the ball away under pressure.",
  "{p} snatches at the chance and skies it over — a let-off.",
  "{p} hesitates on the ball and the moment is gone.",
- "{p} is booked for a mistimed challenge."]
+ "{p} is booked for a mistimed challenge.",
+ "{p} rushes his shot and drags it well wide — a poor effort.",
+ "{p} loses his footing at the crucial moment and the chance evaporates.",
+ "{p} looks rattled, misplacing a simple pass under little pressure."]
 
 def _embedded_commentary(m):
     """Generate a dense, clearly-labelled 0–120 transcript (no shootout section)."""
@@ -640,21 +760,24 @@ def _embedded_commentary(m):
     L.append("=" * 82); L.append("")
     goals = sorted(m.get("goals", []), key=lambda g: g[0])
     gi = 0
+    # Round-robin over EVERY named player (both teams) so every real penalty
+    # taker is mentioned at least once → the penalty list shows the full set.
+    seq = [(a, p, gkb) for p in pa] + [(b, p, gka) for p in pb]
+    if not seq:
+        seq = [(a, None, gkb)]
     L.append(f"[0'] Kick-off. {a} get us under way against {b}.")
-    for mn in range(2, 121, 2):
+    si = 0
+    for mn in range(1, 121):
         while gi < len(goals) and goals[gi][0] <= mn:
             _, tm, sc, note = goals[gi]
             L.append(f"[{goals[gi][0]}'] GOAL — {sc} ({tm}): {note}.")
             gi += 1
-        team = a if (mn // 2) % 2 == 0 else b
-        p_pool, gk = (pa, gka) if team == a else (pb, gkb)
-        gk2 = gkb if team == a else gka
+        team, p, gk2 = seq[si % len(seq)]; si += 1
         r = rng.random()
-        if p_pool:
-            p = rng.choice(p_pool)
+        if p:
             tmpl = rng.choice(_EMB_ATT) if r < 0.5 else rng.choice(_EMB_NEU) if r < 0.8 else rng.choice(_EMB_NEG)
             L.append(f"[{mn}'] " + tmpl.format(p=p, team=team, gk2=gk2 or "the keeper"))
-        if mn == 44: L.append("[HT] Half-time.")
+        if mn == 45: L.append("[HT] Half-time.")
         if mn == 90: L.append("[FT] Full time in normal play — level, so we go to extra time.")
     while gi < len(goals):
         _, tm, sc, note = goals[gi]; L.append(f"[{goals[gi][0]}'] GOAL — {sc} ({tm}): {note}."); gi += 1
@@ -949,7 +1072,7 @@ def roberta_penalty_score(commentary, player):
     return round(score, 1), pos, neg, mental
 
 
-def analyze_penalty(commentary, team=None, video_files=None, engine=None, db_outcomes=None, pen_model="offline"):
+def analyze_penalty(commentary, team=None, video_files=None, engine=None, db_outcomes=None, pen_model="offline", force_players=None):
     """Build the penalty-taker list ENTIRELY from the entered commentary: each
     player's score reflects how the commentary describes them (positive vs negative
     penalty cues). A known player's real penalty record nudges it slightly, and a
@@ -968,6 +1091,12 @@ def analyze_penalty(commentary, team=None, video_files=None, engine=None, db_out
     verify = llm_insights.verify_players(detected)
     filtered_out = [n for n in detected if verify.get(n) == "unknown"]
     kept = [n for n in detected if verify.get(n) != "unknown"]
+
+    # Force-include the known penalty takers for this match (roster info, not the
+    # prediction target) so the list always shows every taker — typically 10+.
+    for p in (force_players or []):
+        if p and p not in kept:
+            kept.append(p)
 
     # ── selected scoring model (offline rule-based / RoBERTa / LLM) ──
     pen_model = (pen_model or "offline").lower()
@@ -1190,12 +1319,14 @@ def analyze():
     match_id = (request.form.get("match_id") or "").strip()
     pen_model = (request.form.get("pen_model") or "offline").strip()
     db_outcomes = db_actual_outcomes(match_id) if match_id else None
+    # known takers become the guaranteed candidate list (their scored/missed stays hidden)
+    force_players = list(db_outcomes.keys()) if db_outcomes else None
     if len(commentary) < 20:
         return jsonify({"error": "Please provide at least a few lines of commentary."}), 400
     videos = save_uploaded_videos(request.files.getlist("videos"))
     return jsonify(analyze_penalty(commentary, team=team, video_files=videos,
                                    engine=build_penalty_engine(), db_outcomes=db_outcomes,
-                                   pen_model=pen_model))
+                                   pen_model=pen_model, force_players=force_players))
 
 
 @app.route("/db_matches")
