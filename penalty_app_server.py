@@ -1196,7 +1196,7 @@ def analyze_penalty(commentary, team=None, video_files=None, engine=None, db_out
     evaluation["source"] = outcome_source
 
     _mnames = {"offline": "Offline rule-based", "roberta": "RoBERTa (transformer)",
-               "llm": "LLM (Groq/OpenAI)"}
+               "llm": "LLM (%s)" % (llm_insights._provider()[0] or "Claude/Groq/OpenAI").capitalize()}
     model_label = _mnames.get(pen_model, pen_model)
     if model_fell_back:
         model_label += " → fell back to offline (model not available)"
@@ -1849,7 +1849,7 @@ Optional video signal: OpenCV motion analysis ─▶ composure score</div>
         <select id="p_model" style="padding:8px 10px;border-radius:8px;min-width:280px;">
           <option value="offline">Offline rule-based (default, fast)</option>
           <option value="roberta">RoBERTa transformer (needs transformers + torch)</option>
-          <option value="llm">LLM — Groq/OpenAI (needs API key)</option>
+          <option value="llm">LLM — Claude / Groq / OpenAI (needs API key)</option>
         </select>
         <div class="hint" style="margin-top:4px;">Pick which model scores penalty suitability. RoBERTa and LLM aim for higher accuracy; if a model isn't installed/configured the app falls back to offline and tells you.</div>
         <button class="go" id="p_go" onclick="runPenalty()">Get penalty list</button>

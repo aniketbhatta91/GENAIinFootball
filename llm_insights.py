@@ -32,9 +32,19 @@ GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 DEFAULT_GROQ_MODEL = "openai/gpt-oss-20b"
 DEFAULT_OPENAI_MODEL = "gpt-4o-mini"
 
+# Anthropic (Claude) via its OpenAI-compatible endpoint — works with the same
+# `openai` client, just a different base URL, key, and model. Override the model
+# with the ANTHROPIC_MODEL environment variable.
+ANTHROPIC_BASE_URL = "https://api.anthropic.com/v1/"
+DEFAULT_ANTHROPIC_MODEL = "claude-haiku-4-5-20251001"
+
 
 def _provider():
-    """Return (name, api_key, base_url, model) for whichever LLM is configured."""
+    """Return (name, api_key, base_url, model) for whichever LLM is configured.
+    Preference order: Anthropic (Claude) -> Groq -> OpenAI."""
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        return ("anthropic", os.environ["ANTHROPIC_API_KEY"], ANTHROPIC_BASE_URL,
+                os.environ.get("ANTHROPIC_MODEL", DEFAULT_ANTHROPIC_MODEL))
     if os.environ.get("GROQ_API_KEY"):
         return ("groq", os.environ["GROQ_API_KEY"], GROQ_BASE_URL,
                 os.environ.get("GROQ_MODEL", DEFAULT_GROQ_MODEL))
@@ -113,7 +123,7 @@ def verify_players(names):
             model=default_model,
             messages=[{"role": "system", "content": "You are a football knowledge checker. Reply only with JSON."},
                       {"role": "user", "content": prompt}],
-            temperature=0.0, max_tokens=400,
+            temperature=0.0, max_tokens=1500,
         )
         txt = resp.choices[0].message.content.strip()
         # strip code fences if present
@@ -221,15 +231,26 @@ def penalty_scores(names, commentary):
             "suitability from 0 to 100 (100 = very reliable from the spot), based on composure, "
             "finishing, and any penalty/spot-kick moments described. If a player is barely "
             "mentioned, use 50. Reply ONLY with a JSON object mapping each exact name to an "
-            "integer 0-100.\n\nPlayers: " + listing + "\n\nCommentary:\n" + (commentary or "")[:6000]
+            "integer 0-100.\n\nPlayers: " + listing + "\n\nCommentary:\n" + (commentary or "")[:3000]
         )
-        resp = client.chat.completions.create(
-            model=default_model,
-            messages=[{"role": "system", "content": "You are a football penalty analyst. Reply only with JSON."},
-                      {"role": "user", "content": prompt}],
-            temperature=0.0, max_tokens=800,
-        )
-        txt = resp.choices[0].message.content.strip()
+
+        def _call(effort):
+            kw = dict(model=default_model,
+                      messages=[{"role": "system", "content": "You are a football penalty analyst. Reply only with JSON."},
+                                {"role": "user", "content": prompt}],
+                      temperature=0.0, max_tokens=4000)
+            if effort:                       # gpt-oss/qwen: minimise 'thinking' tokens
+                kw["extra_body"] = {"reasoning_effort": effort}
+            return client.chat.completions.create(**kw)
+
+        try:
+            resp = _call("low")
+        except Exception:
+            resp = _call(None)               # model doesn't accept reasoning_effort
+        msg = resp.choices[0].message
+        txt = (msg.content or "").strip()
+        if not txt:                          # reasoning models sometimes put text here
+            txt = (getattr(msg, "reasoning", "") or "").strip()
         core = txt[txt.find("{"): txt.rfind("}") + 1]
         try:
             parsed = _json.loads(core)
