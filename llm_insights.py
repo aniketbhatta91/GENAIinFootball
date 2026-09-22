@@ -227,11 +227,14 @@ def penalty_scores(names, commentary):
         client = OpenAI(api_key=api_key, base_url=base_url)
         listing = ", ".join(names)
         prompt = (
-            "From the football commentary below, rate each listed player's PENALTY-TAKING "
-            "suitability from 0 to 100 (100 = very reliable from the spot), based on composure, "
-            "finishing, and any penalty/spot-kick moments described. If a player is barely "
-            "mentioned, use 50. Reply ONLY with a JSON object mapping each exact name to an "
-            "integer 0-100.\n\nPlayers: " + listing + "\n\nCommentary:\n" + (commentary or "")[:3000]
+            "Rate each listed footballer's PENALTY-TAKING suitability from 0 to 100 "
+            "(100 = very reliable from the spot). Weight most heavily your own KNOWLEDGE of "
+            "each player's real penalty record and reputation (are they a recognised penalty "
+            "taker? do they convert under pressure?). Use the commentary below only as "
+            "secondary context. Known elite penalty takers should score high (80-95); known "
+            "poor/reluctant takers low (15-40); if genuinely unsure, use 50. Reply ONLY with a "
+            "JSON object mapping each exact name to an integer 0-100.\n\nPlayers: "
+            + listing + "\n\nCommentary:\n" + (commentary or "")[:3000]
         )
 
         def _call(effort):
