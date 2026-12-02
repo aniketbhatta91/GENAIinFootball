@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="0.55" stop-color="#12345e"/>
+      <stop offset="1" stop-color="#1b4a7a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="628" fill="url(#bg)"/>
+  <rect width="1200" height="628" fill="url(#glow)"/>
+
+  <!-- faint data grid -->
+  <g stroke="#ffffff" stroke-opacity="0.06">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="314" x2="1200" y2="314"/>
+    <line x1="0" y1="471" x2="1200" y2="471"/>
+    <line x1="200" y1="0" x2="200" y2="628"/>
+    <line x1="400" y1="0" x2="400" y2="628"/>
+    <line x1="600" y1="0" x2="600" y2="628"/>
+    <line x1="800" y1="0" x2="800" y2="628"/>
+    <line x1="1000" y1="0" x2="1000" y2="628"/>
+  </g>
+
+  <!-- abstract performance line + nodes -->
+  <polyline points="60,470 220,430 380,450 540,360 700,380 860,270 1020,300 1140,190"
+            fill="none" stroke="#4da3ff" stroke-width="4" stroke-opacity="0.85"/>
+  <g fill="#7fd0ff">
+    <circle cx="220" cy="430" r="6"/><circle cx="540" cy="360" r="6"/>
+    <circle cx="860" cy="270" r="7"/><circle cx="1140" cy="190" r="8"/>
+  </g>
+
+  <!-- pitch arc motif, bottom-left -->
+  <g stroke="#ffffff" stroke-opacity="0.12" fill="none" stroke-width="3">
+    <circle cx="90" cy="560" r="120"/>
+    <line x1="90" y1="0" x2="90" y2="628" stroke-opacity="0.06"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="80" y="150" fill="#7fd0ff" font-size="26" font-weight="600" letter-spacing="4">ARTIFICIAL INTELLIGENCE  ·  SPORT</text>
+
+  <!-- title -->
+  <text x="78" y="300" fill="#ffffff" font-size="86" font-weight="800">The Quiet Revolution</text>
+
+  <!-- subtitle -->
+  <text x="80" y="372" fill="#cfe0f5" font-size="40" font-weight="400">How AI Is Reshaping Sport</text>
+
+  <!-- kicker line -->
+  <text x="80" y="500" fill="#9fb6d4" font-size="26" font-weight="400">From the highlight reel to the backroom — the edge that decides the next decade.</text>
+</svg>

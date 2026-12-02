@@ -1,0 +1,163 @@
+REAL COMMENTARY — ESPN ball-by-ball (gameId 498147). Actual players, events,
+goals, cards and penalty shootout. Not reconstructed.
+Colombia vs England
+======================================================================
+
+[0'] Lineups are announced and players are warming up.
+[0'] First Half begins.
+[3'] Foul by Yerry Mina (Colombia).
+[3'] Raheem Sterling (England) wins a free kick in the attacking half.
+[3'] Davinson Sánchez (Colombia) wins a free kick in the defensive half.
+[3'] Foul by Jesse Lingard (England).
+[5'] Hand ball by Yerry Mina (Colombia).
+[6'] Corner,England. Conceded by Yerry Mina.
+[7'] Foul by Wílmar Barrios (Colombia).
+[7'] Harry Kane (England) wins a free kick on the right wing.
+[8'] Attempt blocked. Raheem Sterling (England) right footed shot from the right side of the box is blocked. Assisted by Kieran Trippier.
+[8'] Corner,England. Conceded by Johan Mojica.
+[10'] Corner,England. Conceded by Wílmar Barrios.
+[10'] Foul by John Stones (England).
+[10'] Jefferson Lerma (Colombia) wins a free kick in the defensive half.
+[12'] Foul by Yerry Mina (Colombia).
+[12'] Raheem Sterling (England) wins a free kick in the attacking half.
+[13'] Attempt blocked. Raheem Sterling (England) right footed shot from outside the box is blocked. Assisted by Ashley Young with a headed pass.
+[16'] Attempt missed. Harry Kane (England) header from the left side of the six yard box is just a bit too high. Assisted by Kieran Trippier with a cross.
+[19'] Foul by Radamel Falcao (Colombia).
+[19'] Kyle Walker (England) wins a free kick in the defensive half.
+[22'] Attempt blocked. Juan Cuadrado (Colombia) right footed shot from outside the box is blocked. Assisted by Juan Quintero.
+[23'] Attempt missed. Johan Mojica (Colombia) left footed shot from outside the box is high and wide to the right.
+[26'] Dele Alli (England) wins a free kick on the left wing.
+[26'] Foul by Carlos Sánchez (Colombia).
+[27'] Corner,England. Conceded by Davinson Sánchez.
+[30'] Foul by Kieran Trippier (England).
+[30'] Radamel Falcao (Colombia) wins a free kick in the defensive half.
+[31'] Attempt blocked. Raheem Sterling (England) left footed shot from outside the box is blocked. Assisted by Harry Maguire.
+[33'] Attempt missed. Juan Quintero (Colombia) left footed shot from outside the box misses to the right. Assisted by Radamel Falcao.
+[38'] Foul by Jefferson Lerma (Colombia).
+[38'] Harry Kane (England) wins a free kick in the attacking half.
+[41'] Wílmar Barrios (Colombia) is shown the yellow card.
+[42'] Attempt missed. Kieran Trippier (England) right footed shot from outside the box is close, but misses to the left from a direct free kick.
+[45'] Attempt missed. Harry Kane (England) right footed shot from outside the box is close, but misses to the left. Assisted by Jesse Lingard.
+[45'] Fourth official has announced 3 minutes of added time.
+[45'+2'] Attempt saved. Juan Quintero (Colombia) left footed shot from outside the box is saved in the centre of the goal by Jordan Pickford (England). Assisted by Santiago Arias.
+[45'+2'] Attempt missed. Jesse Lingard (England) right footed shot from the centre of the box is too high.
+[45'+3'] Delay in match because of an injury Dele Alli (England).
+[45'+4'] Delay over. They are ready to continue.
+[45'+5'] Offside, Colombia. Radamel Falcao is caught offside.
+[45'+5'] First Half ends, Colombia 0, England 0.
+[45'] Second Half begins Colombia 0, England 0.
+[46'] Foul by Jordan Henderson (England).
+[46'] Juan Cuadrado (Colombia) wins a free kick in the defensive half.
+[49'] Foul by Radamel Falcao (Colombia).
+[49'] Kyle Walker (England) wins a free kick in the defensive half.
+[52'] Foul by Santiago Arias (Colombia).
+[52'] Harry Kane (England) wins a free kick in the attacking half.
+[52'] Santiago Arias (Colombia) is shown the yellow card for a bad foul.
+[53'] Corner,England. Conceded by Davinson Sánchez.
+[54'] Penalty England. Harry Kane draws a foul in the penalty area.
+[54'] Penalty conceded by Carlos Sánchez (Colombia) after a foul in the penalty area.
+[54'] Carlos Sánchez (Colombia) is shown the yellow card for a bad foul.
+[56'] Jordan Henderson (England) is shown the yellow card.
+[57'] Goal! Colombia 0, England 1. Harry Kane (England) converts the penalty with a right footed shot to the centre of the goal.
+[59'] Foul by John Stones (England).
+[59'] Radamel Falcao (Colombia) wins a free kick in the attacking half.
+[59'] Attempt blocked. Juan Quintero (Colombia) left footed shot from outside the box is blocked. Assisted by Wílmar Barrios.
+[60'] Foul by Kieran Trippier (England).
+[60'] Juan Cuadrado (Colombia) wins a free kick in the defensive half.
+[61'] Substitution, Colombia. Carlos Bacca replaces Jefferson Lerma.
+[62'] Foul by Wílmar Barrios (Colombia).
+[62'] Harry Kane (England) wins a free kick on the left wing.
+[63'] Attempt missed. Dele Alli (England) header from the left side of the six yard box is just a bit too high. Assisted by Kieran Trippier following a set piece situation.
+[63'] Radamel Falcao (Colombia) is shown the yellow card.
+[64'] Foul by Carlos Bacca (Colombia).
+[64'] Harry Maguire (England) wins a free kick in the defensive half.
+[64'] Foul by Carlos Bacca (Colombia).
+[64'] John Stones (England) wins a free kick in the defensive half.
+[64'] Carlos Bacca (Colombia) is shown the yellow card for a bad foul.
+[65'] Foul by Dele Alli (England).
+[65'] Santiago Arias (Colombia) wins a free kick in the defensive half.
+[66'] Dele Alli (England) wins a free kick in the defensive half.
+[66'] Foul by Wílmar Barrios (Colombia).
+[68'] Delay in match because of an injury Ashley Young (England).
+[69'] Delay over. They are ready to continue.
+[69'] Carlos Sánchez (Colombia) wins a free kick in the defensive half.
+[69'] Foul by Jesse Lingard (England).
+[69'] Jesse Lingard (England) is shown the yellow card for a bad foul.
+[72'] Foul by Raheem Sterling (England).
+[72'] Santiago Arias (Colombia) wins a free kick in the defensive half.
+[73'] Corner,England. Conceded by Davinson Sánchez.
+[73'] Attempt missed. Harry Maguire (England) header from the centre of the box is just a bit too high. Assisted by Ashley Young following a corner.
+[74'] Foul by Juan Cuadrado (Colombia).
+[74'] Harry Kane (England) wins a free kick on the left wing.
+[75'] Offside, England. Harry Kane is caught offside.
+[78'] Dele Alli (England) wins a free kick in the defensive half.
+[78'] Foul by Carlos Bacca (Colombia).
+[79'] Substitution, Colombia. Mateus Uribe replaces Carlos Sánchez.
+[80'] Foul by Wílmar Barrios (Colombia).
+[80'] Harry Kane (England) wins a free kick on the left wing.
+[81'] Substitution, England. Eric Dier replaces Dele Alli.
+[81'] Attempt missed. Juan Cuadrado (Colombia) right footed shot from the right side of the box is close, but misses the top right corner. Assisted by Carlos Bacca following a fast break.
+[83'] Foul by Jesse Lingard (England).
+[83'] Wílmar Barrios (Colombia) wins a free kick in the defensive half.
+[83'] Foul by Radamel Falcao (Colombia).
+[83'] Harry Kane (England) wins a free kick in the attacking half.
+[84'] Attempt missed. Harry Maguire (England) header from the centre of the box is just a bit too high. Assisted by Kieran Trippier following a set piece situation.
+[85'] Attempt missed. Davinson Sánchez (Colombia) header from the centre of the box misses to the left. Assisted by Juan Cuadrado with a cross.
+[86'] Attempt missed. Radamel Falcao (Colombia) header from the centre of the box is high and wide to the right. Assisted by Johan Mojica with a cross.
+[87'] Attempt saved. Radamel Falcao (Colombia) right footed shot from outside the box is saved in the centre of the goal by Jordan Pickford (England). Assisted by Carlos Bacca.
+[88'] Substitution, Colombia. Luis Muriel replaces Juan Quintero.
+[88'] Substitution, England. Jamie Vardy replaces Raheem Sterling.
+[89'] Foul by Davinson Sánchez (Colombia).
+[89'] Harry Kane (England) wins a free kick in the attacking half.
+[90'] Fourth official has announced 5 minutes of added time.
+[90'+1'] Foul by Juan Cuadrado (Colombia).
+[90'+1'] Jordan Henderson (England) wins a free kick in the defensive half.
+[90'+2'] Foul by Harry Kane (England).
+[90'+2'] Santiago Arias (Colombia) wins a free kick in the defensive half.
+[90'+3'] Attempt saved. Mateus Uribe (Colombia) right footed shot from outside the box is saved in the top right corner by Jordan Pickford (England). Assisted by Yerry Mina.
+[90'+3'] Corner,Colombia. Conceded by Jordan Pickford.
+[90'+3'] Goal! Colombia 1, England 1. Yerry Mina (Colombia) header from the centre of the box to the top left corner. Assisted by Juan Cuadrado with a cross following a corner.
+[90'+7'] Second Half ends, Colombia 1, England 1.
+[90'] First Half Extra Time begins Colombia 1, England 1.
+[91'] Ashley Young (England) wins a free kick on the left wing.
+[91'] Foul by Wílmar Barrios (Colombia).
+[93'] Carlos Bacca (Colombia) wins a free kick in the defensive half.
+[93'] Foul by Eric Dier (England).
+[101'] Attempt blocked. Carlos Bacca (Colombia) header from the centre of the box is blocked. Assisted by Juan Cuadrado with a cross.
+[101'] Corner,Colombia. Conceded by Kyle Walker.
+[102'] Attempt missed. Davinson Sánchez (Colombia) header from the centre of the box is high and wide to the left. Assisted by Juan Cuadrado with a cross following a corner.
+[102'] Substitution, England. Danny Rose replaces Ashley Young.
+[103'] Foul by Jesse Lingard (England).
+[103'] Johan Mojica (Colombia) wins a free kick in the defensive half.
+[104'] Attempt missed. Radamel Falcao (Colombia) header from the centre of the box is close, but misses to the left. Assisted by Johan Mojica with a cross.
+[105'] Fourth official has announced 1 minutes of added time.
+[105'+1'] Foul by Luis Muriel (Colombia).
+[105'+1'] Kieran Trippier (England) wins a free kick in the defensive half.
+[105'+2'] First Half Extra Time ends, Colombia 1, England 1.
+[105'] Second Half Extra Time begins Colombia 1, England 1.
+[106'] Attempt blocked. Jesse Lingard (England) left footed shot from outside the box is blocked. Assisted by Harry Kane.
+[106'] Offside, England. Jamie Vardy is caught offside.
+[108'] Attempt blocked. Jamie Vardy (England) right footed shot from the right side of the box is blocked. Assisted by Jesse Lingard.
+[112'] Attempt missed. Danny Rose (England) left footed shot from the left side of the box is close, but misses to the right. Assisted by Jordan Henderson.
+[113'] Substitution, England. Marcus Rashford replaces Kyle Walker because of an injury.
+[114'] Corner,England. Conceded by Wílmar Barrios.
+[115'] Attempt missed. Eric Dier (England) header from the centre of the box is too high. Assisted by Kieran Trippier with a cross following a corner.
+[116'] Substitution, Colombia. Cristián Zapata replaces Santiago Arias because of an injury.
+[118'] Danny Rose (England) wins a free kick on the left wing.
+[118'] Foul by Juan Cuadrado (Colombia).
+[118'] Juan Cuadrado (Colombia) is shown the yellow card for a bad foul.
+[120'] Fourth official has announced 1 minutes of added time.
+[120'+2'] Second Half Extra Time ends, Colombia 1, England 1.
+[120'] Penalty Shootout begins Colombia 1, England 1.
+[120'] Goal! Colombia 1(1), England 1. Radamel Falcao (Colombia) converts the penalty with a right footed shot to the high centre of the goal.
+[120'] Goal! Colombia 1(1), England 1(1). Harry Kane (England) converts the penalty with a right footed shot to the bottom left corner.
+[120'] Goal! Colombia 1(2), England 1(1). Juan Cuadrado (Colombia) converts the penalty with a right footed shot to the top left corner.
+[120'] Goal! Colombia 1(2), England 1(2). Marcus Rashford (England) converts the penalty with a right footed shot to the bottom left corner.
+[120'] Goal! Colombia 1(3), England 1(2). Luis Muriel (Colombia) converts the penalty with a right footed shot to the bottom right corner.
+[120'] Penalty saved. Jordan Henderson (England) right footed shot saved in the bottom right corner by David Ospina (Colombia).
+[120'] Penalty missed! Still Colombia 1(3), England 1(2). Mateus Uribe (Colombia) hits the bar with a right footed shot.
+[120'] Goal! Colombia 1(3), England 1(3). Kieran Trippier (England) converts the penalty with a right footed shot to the top left corner.
+[120'] Penalty saved. Carlos Bacca (Colombia) right footed shot saved in the bottom left corner by Jordan Pickford (England).
+[120'] Goal! Colombia 1(3), England 1(4). Eric Dier (England) converts the penalty with a right footed shot to the bottom left corner.
+[120'] Penalty Shootout ends, Colombia 1(3), England 1(4).
+[0'] Match ends, Colombia 1(3), England 1(4).

@@ -23,3 +23,13 @@ Thumbs.db
 .idea/
 .vscode/
 *.log
+
+# Node
+node_modules/
+
+# Editor lock files
+.~lock.*#
+*~
+
+# LLM run cache (local only)
+fable_cache.json

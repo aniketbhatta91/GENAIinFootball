@@ -82,9 +82,23 @@ def db_list_matches():
                            "match_date": m["date"], "shootout_score": m["so"], "winner": m["winner"]})
     return result
 
+def _strip_shootout(txt):
+    for marker in ("PENALTY SHOOTOUT", "Penalty Shootout begins"):
+        i = txt.find(marker)
+        if i != -1:
+            return txt[:i].rstrip() + "\n"
+    return txt
+
 def db_commentary_0_120(match_id):
-    """Return the match commentary with the PENALTY SHOOTOUT section stripped, so the
-    model only ever sees 0–120 minutes. The per-taker outcomes stay held-back."""
+    """Return the match commentary with the shootout stripped, so the model only ever
+    sees 0–120 minutes. Prefers REAL ESPN commentary (real_commentary/<id>.txt) when
+    present; otherwise falls back to embedded/DB reconstructed commentary."""
+    real = os.path.join(BASE, "real_commentary", match_id + ".txt")
+    if os.path.exists(real):
+        try:
+            return _strip_shootout(open(real, encoding="utf-8").read())
+        except Exception:
+            pass
     emb = _embedded_by_id().get(match_id)
     if emb:
         return _embedded_commentary(emb)
@@ -995,6 +1009,21 @@ def evaluate_penalty_run(results, outcomes):
     reco_rate = round(100 * reco_scored / len(reco)) if reco else None
     base_rate = round(100 * len(scorers) / len(graded)) if graded else None
 
+    # Precision / Recall / F1 — treating RECOMMENDED as the positive prediction and
+    # "actually scored" as the positive outcome.
+    #   TP = recommended & scored   FP = recommended & missed   FN = not-recommended & scored
+    tp = reco_scored
+    fp = len(reco) - reco_scored
+    fn = len(scorers) - tp                      # actual scorers the model did NOT recommend
+    precision = (tp / (tp + fp)) if (tp + fp) else None
+    recall = (tp / (tp + fn)) if (tp + fn) else None
+    f1 = (2 * precision * recall / (precision + recall)
+          if precision and recall and (precision + recall) > 0 else
+          (0.0 if (precision is not None and recall is not None) else None))
+    precision_pct = round(100 * precision) if precision is not None else None
+    recall_pct = round(100 * recall) if recall is not None else None
+    f1_pct = round(100 * f1) if f1 is not None else None
+
     return {
         "scorers": [r["player"] for r in scorers],
         "missers": [r["player"] for r in missers],
@@ -1002,6 +1031,8 @@ def evaluate_penalty_run(results, outcomes):
         "n_with_outcome": len(scorers) + len(missers),
         "reco_rate": reco_rate, "reco_scored": reco_scored, "reco_total": len(reco),
         "base_rate": base_rate,
+        "precision": precision_pct, "recall": recall_pct, "f1": f1_pct,
+        "tp": tp, "fp": fp, "fn": fn,
     }
 
 

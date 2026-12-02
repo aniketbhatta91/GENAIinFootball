@@ -1,0 +1,204 @@
+REAL COMMENTARY — ESPN ball-by-ball (gameId 383254). Actual players, events,
+goals, cards and penalty shootout. Not reconstructed.
+Brazil vs Chile
+======================================================================
+
+[0'] Lineups are announced and players are warming up.
+[0'] First Half begins.
+[1'] Foul by Fernandinho (Brazil).
+[1'] Marcelo Díaz (Chile) wins a free kick in the defensive half.
+[1'] Arturo Vidal (Chile) wins a free kick on the left wing.
+[1'] Foul by Thiago Silva (Brazil).
+[3'] Foul by Fred (Brazil).
+[3'] Francisco Silva (Chile) wins a free kick in the defensive half.
+[3'] Charles Aránguiz (Chile) wins a free kick in the defensive half.
+[3'] Foul by Fernandinho (Brazil).
+[4'] Foul by Charles Aránguiz (Chile).
+[4'] Neymar (Brazil) wins a free kick in the attacking half.
+[5'] Corner,Brazil. Conceded by Francisco Silva.
+[6'] Attempt missed. Marcelo (Brazil) left footed shot from outside the box is close, but misses to the left following a corner.
+[6'] Attempt missed. Marcelo Díaz (Chile) right footed shot from outside the box is close, but misses to the right.
+[7'] Delay in match because of an injury Neymar (Brazil).
+[7'] Delay over. They are ready to continue.
+[8'] Alexis Sánchez (Chile) wins a free kick on the right wing.
+[8'] Foul by Marcelo (Brazil).
+[10'] Arturo Vidal (Chile) wins a free kick in the defensive half.
+[10'] Foul by Hulk (Brazil).
+[11'] Arturo Vidal (Chile) wins a free kick in the defensive half.
+[11'] Foul by Neymar (Brazil).
+[14'] Foul by Francisco Silva (Chile).
+[14'] Luiz Gustavo (Brazil) wins a free kick on the left wing.
+[15'] Foul by Neymar (Brazil).
+[15'] Francisco Silva (Chile) wins a free kick in the defensive half.
+[17'] Hand ball by Eugenio Mena (Chile).
+[17'] Eugenio Mena (Chile) is shown the yellow card for hand ball.
+[18'] Corner,Brazil. Conceded by Claudio Bravo.
+[18'] Goal! Brazil 1, Chile 0. David Luiz (Brazil) with an attempt from very close range to the top right corner following a corner.
+[20'] Foul by Arturo Vidal (Chile).
+[20'] Hulk (Brazil) wins a free kick in the attacking half.
+[21'] Alexis Sánchez (Chile) wins a free kick in the defensive half.
+[21'] Foul by Luiz Gustavo (Brazil).
+[21'] Alexis Sánchez (Chile) wins a free kick on the right wing.
+[21'] Foul by Marcelo (Brazil).
+[23'] Foul by Neymar (Brazil).
+[23'] Gary Medel (Chile) wins a free kick in the attacking half.
+[26'] Attempt missed. Neymar (Brazil) left footed shot from the left side of the box misses to the right. Assisted by Fred following a fast break.
+[27'] Foul by Francisco Silva (Chile).
+[27'] Neymar (Brazil) wins a free kick in the defensive half.
+[29'] Foul by Arturo Vidal (Chile).
+[29'] Neymar (Brazil) wins a free kick on the left wing.
+[29'] Delay in match because of an injury Neymar (Brazil).
+[30'] Delay over. They are ready to continue.
+[31'] Foul by Fernandinho (Brazil).
+[31'] Marcelo Díaz (Chile) wins a free kick in the defensive half.
+[31'] Alexis Sánchez (Chile) wins a free kick in the defensive half.
+[31'] Foul by Fernandinho (Brazil).
+[32'] Goal! Brazil 1, Chile 1. Alexis Sánchez (Chile) right footed shot from the right side of the box to the bottom left corner. Assisted by Eduardo Vargas.
+[35'] Hand ball by Alexis Sánchez (Chile).
+[36'] Attempt blocked. Neymar (Brazil) header from the centre of the box is blocked. Assisted by Oscar with a cross.
+[36'] Corner,Brazil. Conceded by Francisco Silva.
+[36'] Attempt blocked. Luiz Gustavo (Brazil) left footed shot from outside the box is blocked.
+[37'] Corner,Brazil. Conceded by Gonzalo Jara.
+[37'] Corner,Brazil. Conceded by Mauricio Isla.
+[38'] Arturo Vidal (Chile) wins a free kick in the defensive half.
+[38'] Foul by David Luiz (Brazil).
+[39'] Foul by Gonzalo Jara (Chile).
+[39'] Fred (Brazil) wins a free kick in the defensive half.
+[39'] Attempt missed. Fred (Brazil) left footed shot from the centre of the box is too high.
+[40'] Foul by Francisco Silva (Chile).
+[40'] Neymar (Brazil) wins a free kick in the attacking half.
+[40'] Francisco Silva (Chile) is shown the yellow card.
+[42'] Attempt saved. Arturo Vidal (Chile) right footed shot from the centre of the box is saved in the bottom left corner by Julio César (Brazil). Assisted by Gonzalo Jara.
+[42'] Attempt saved. Dani Alves (Brazil) right footed shot from outside the box is saved in the top centre of the goal by Claudio Bravo (Chile). Assisted by Neymar.
+[42'] Corner,Brazil. Conceded by Claudio Bravo.
+[44'] Attempt blocked. Fred (Brazil) right footed shot from the right side of the box is blocked. Assisted by Oscar.
+[44'] Attempt missed. Hulk (Brazil) left footed shot from outside the box misses to the right. Assisted by Luiz Gustavo.
+[45'] Attempt missed. Fred (Brazil) header from the centre of the box misses to the left. Assisted by Neymar with a cross.
+[45'+1'] Fourth official has announced 2 minutes of added time.
+[45'+1'] Attempt blocked. Charles Aránguiz (Chile) right footed shot from the right side of the six yard box is blocked. Assisted by Alexis Sánchez.
+[45'+1'] Corner,Chile. Conceded by David Luiz.
+[45'+2'] Corner,Chile. Conceded by Thiago Silva.
+[45'+2'] Attempt missed. Eugenio Mena (Chile) right footed shot from outside the box is high and wide to the right following a corner.
+[45'+3'] First Half ends, Brazil 1, Chile 1.
+[45'] Second Half begins Brazil 1, Chile 1.
+[47'] Arturo Vidal (Chile) wins a free kick on the right wing.
+[47'] Foul by David Luiz (Brazil).
+[49'] Attempt missed. Fernandinho (Brazil) right footed shot from outside the box misses to the left. Assisted by Marcelo.
+[55'] Hand ball by Hulk (Brazil).
+[55'] Hulk (Brazil) is shown the yellow card for hand ball.
+[56'] Corner,Chile. Conceded by Julio César.
+[57'] Substitution, Chile. Felipe Gutiérrez replaces Eduardo Vargas.
+[57'] Alexis Sánchez (Chile) wins a free kick on the left wing.
+[57'] Foul by Fernandinho (Brazil).
+[59'] Foul by Luiz Gustavo (Brazil).
+[59'] Mauricio Isla (Chile) wins a free kick in the defensive half.
+[60'] Arturo Vidal (Chile) wins a free kick on the right wing.
+[60'] Foul by Luiz Gustavo (Brazil).
+[60'] Luiz Gustavo (Brazil) is shown the yellow card for a bad foul.
+[61'] Foul by Fernandinho (Brazil).
+[61'] Francisco Silva (Chile) wins a free kick on the left wing.
+[61'] Foul by Felipe Gutiérrez (Chile).
+[61'] Marcelo (Brazil) wins a free kick in the defensive half.
+[62'] Foul by Mauricio Isla (Chile).
+[62'] Thiago Silva (Brazil) wins a free kick in the defensive half.
+[64'] Substitution, Brazil. Jô replaces Fred.
+[64'] Attempt saved. Charles Aránguiz (Chile) left footed shot from the centre of the box is saved in the bottom right corner by Julio César (Brazil). Assisted by Mauricio Isla.
+[64'] Corner,Chile. Conceded by Julio César.
+[69'] Offside, Brazil. Neymar is caught offside.
+[71'] Fernandinho (Brazil) wins a free kick in the defensive half.
+[71'] Foul by Felipe Gutiérrez (Chile).
+[72'] Substitution, Brazil. Ramires replaces Fernandinho.
+[74'] Attempt missed. Jô (Brazil) right footed shot from very close range misses to the right.
+[75'] Delay in match because of an injury Alexis Sánchez (Chile).
+[76'] Delay over. They are ready to continue.
+[76'] Attempt missed. Hulk (Brazil) left footed shot from outside the box misses to the right. Assisted by Luiz Gustavo.
+[77'] Foul by Felipe Gutiérrez (Chile).
+[77'] Ramires (Brazil) wins a free kick in the defensive half.
+[79'] Foul by Gonzalo Jara (Chile).
+[79'] Jô (Brazil) wins a free kick in the defensive half.
+[81'] Attempt saved. Neymar (Brazil) header from the centre of the box is saved in the centre of the goal by Claudio Bravo (Chile). Assisted by Dani Alves.
+[83'] Attempt saved. Hulk (Brazil) right footed shot from the centre of the box is saved in the top centre of the goal by Claudio Bravo (Chile). Assisted by Ramires.
+[84'] Foul by Hulk (Brazil).
+[84'] Mauricio Isla (Chile) wins a free kick in the defensive half.
+[87'] Substitution, Chile. Mauricio Pinilla replaces Arturo Vidal.
+[90'] Fourth official has announced 3 minutes of added time.
+[90'+1'] Attempt blocked. Charles Aránguiz (Chile) left footed shot from the centre of the box is blocked. Assisted by Mauricio Isla.
+[90'+2'] Corner,Chile. Conceded by Dani Alves.
+[90'+3'] Offside, Chile. Mauricio Isla is caught offside.
+[90'+4'] Second Half ends, Brazil 1, Chile 1.
+[90'] First Half Extra Time begins Brazil 1, Chile 1.
+[91'] Foul by Eugenio Mena (Chile).
+[91'] Hulk (Brazil) wins a free kick on the left wing.
+[92'] Attempt blocked. Neymar (Brazil) right footed shot from a difficult angle and long range on the left is blocked.
+[92'] Corner,Brazil. Conceded by Felipe Gutiérrez.
+[93'] Claudio Bravo (Chile) wins a free kick in the defensive half.
+[93'] Foul by Jô (Brazil).
+[93'] Jô (Brazil) is shown the yellow card for a bad foul.
+[94'] Alexis Sánchez (Chile) wins a free kick in the attacking half.
+[94'] Foul by Ramires (Brazil).
+[95'] Attempt missed. Marcelo Díaz (Chile) right footed shot from more than 35 yards misses to the left from a direct free kick.
+[96'] Foul by Neymar (Brazil).
+[96'] Francisco Silva (Chile) wins a free kick in the defensive half.
+[97'] Dani Alves (Brazil) wins a free kick in the defensive half.
+[97'] Foul by Alexis Sánchez (Chile).
+[100'] Attempt blocked. Jô (Brazil) left footed shot from the left side of the box is blocked. Assisted by Marcelo.
+[101'] Attempt saved. Oscar (Brazil) header from the centre of the box is saved in the bottom left corner by Claudio Bravo (Chile). Assisted by Hulk with a cross.
+[102'] Foul by Charles Aránguiz (Chile).
+[102'] Oscar (Brazil) wins a free kick in the defensive half.
+[102'] David Luiz (Brazil) wins a free kick in the attacking half.
+[102'] Foul by Mauricio Pinilla (Chile).
+[102'] Mauricio Pinilla (Chile) is shown the yellow card for a bad foul.
+[103'] Attempt saved. Hulk (Brazil) left footed shot from outside the box is saved in the bottom left corner by Claudio Bravo (Chile). Assisted by Dani Alves.
+[104'] Alexis Sánchez (Chile) wins a free kick on the right wing.
+[104'] Foul by David Luiz (Brazil).
+[105'] Foul by Francisco Silva (Chile).
+[105'] Neymar (Brazil) wins a free kick in the defensive half.
+[105'] Offside, Brazil. Neymar is caught offside.
+[105'] Fourth official has announced 1 minutes of added time.
+[105'+1'] Foul by Dani Alves (Brazil).
+[105'+1'] Mauricio Pinilla (Chile) wins a free kick in the attacking half.
+[105'+2'] Dani Alves (Brazil) is shown the yellow card for a bad foul.
+[105'+2'] Attempt missed. Alexis Sánchez (Chile) right footed shot from outside the box misses to the right from a direct free kick.
+[105'+2'] First Half Extra Time ends, Brazil 1, Chile 1.
+[105'] Second Half Extra Time begins Brazil 1, Chile 1.
+[105'] Substitution, Brazil. Willian replaces Oscar.
+[106'] Corner,Brazil. Conceded by Gary Medel.
+[107'] Attempt missed. Jô (Brazil) header from the left side of the six yard box is just a bit too high. Assisted by Neymar with a cross following a corner.
+[108'] Delay in match because of an injury Gary Medel (Chile).
+[108'] Delay over. They are ready to continue.
+[108'] Substitution, Chile. José Rojas replaces Gary Medel because of an injury.
+[110'] Felipe Gutiérrez (Chile) wins a free kick in the defensive half.
+[110'] Foul by Ramires (Brazil).
+[111'] Attempt missed. Mauricio Pinilla (Chile) right footed shot from outside the box is high and wide to the right. Assisted by Francisco Silva following a set piece situation.
+[111'] Foul by Francisco Silva (Chile).
+[111'] Jô (Brazil) wins a free kick in the attacking half.
+[112'] Attempt missed. Dani Alves (Brazil) right footed shot from outside the box is high and wide to the right. Assisted by Willian following a set piece situation.
+[113'] Foul by Mauricio Pinilla (Chile).
+[113'] Luiz Gustavo (Brazil) wins a free kick in the attacking half.
+[113'] Attempt blocked. Mauricio Pinilla (Chile) right footed shot from outside the box is blocked. Assisted by Eugenio Mena.
+[113'] Attempt missed. Marcelo Díaz (Chile) right footed shot from outside the box is high and wide to the right. Assisted by Charles Aránguiz.
+[115'] Foul by Eugenio Mena (Chile).
+[115'] Hulk (Brazil) wins a free kick on the right wing.
+[116'] Felipe Gutiérrez (Chile) wins a free kick in the defensive half.
+[116'] Foul by Ramires (Brazil).
+[118'] Foul by Felipe Gutiérrez (Chile).
+[118'] Marcelo (Brazil) wins a free kick on the left wing.
+[119'] Attempt missed. Hulk (Brazil) left footed shot from outside the box is high and wide to the left. Assisted by Luiz Gustavo.
+[120'] Mauricio Pinilla (Chile) hits the bar with a right footed shot from the centre of the box. Assisted by Alexis Sánchez.
+[120'+1'] Corner,Brazil. Conceded by José Rojas.
+[120'+1'] Fourth official has announced 2 minutes of added time.
+[120'+1'] Attempt missed. Ramires (Brazil) right footed shot from outside the box is close, but misses to the left. Assisted by Willian following a corner.
+[120'+2'] Second Half Extra Time ends, Brazil 1, Chile 1.
+[120'] Penalty Shootout begins Brazil 1, Chile 1.
+[120'] Goal! Brazil 1(1), Chile 1. David Luiz (Brazil) converts the penalty with a right footed shot to the bottom left corner.
+[120'] Penalty saved. Mauricio Pinilla (Chile) right footed shot saved in the centre of the goal by Julio César (Brazil).
+[120'] Penalty missed. Willian (Brazil) right footed shot is close, but misses to the left.
+[120'] Penalty saved. Alexis Sánchez (Chile) right footed shot saved in the bottom left corner by Julio César (Brazil).
+[120'] Goal! Brazil 1(2), Chile 1. Marcelo (Brazil) converts the penalty with a left footed shot to the top right corner.
+[120'] Goal! Brazil 1(2), Chile 1(1). Charles Aránguiz (Chile) converts the penalty with a right footed shot to the top right corner.
+[120'] Penalty saved. Hulk (Brazil) left footed shot saved in the centre of the goal by Claudio Bravo (Chile).
+[120'] Goal! Brazil 1(2), Chile 1(2). Marcelo Díaz (Chile) converts the penalty with a right footed shot to the centre of the goal.
+[120'] Goal! Brazil 1(3), Chile 1(2). Neymar (Brazil) converts the penalty with a right footed shot to the bottom left corner.
+[120'] Penalty missed! Still Brazil 1(3), Chile 1(2). Gonzalo Jara (Chile) hits the right post with a right footed shot.
+[120'] Penalty Shootout ends, Brazil 1(3), Chile 1(2).
+[0'] Match ends, Brazil 1(3), Chile 1(2).

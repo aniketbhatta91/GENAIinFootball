@@ -1,0 +1,20 @@
+match_id,home,away,reco_conversion_%,pairwise_%,n_with_outcome
+AC2004_QF_BAH_UZB,Bahrain,Uzbekistan,100,81,12
+AC2004_QF_JPN_JOR,Japan,Jordan,29,32,15
+AC2004_SF_CHN_IRN,China PR,Iran,80,57,10
+AC2007_3RD_KOR_JPN,South Korea,Japan,83,25,13
+AC2007_QF_JPN_AUS,Japan,Australia,80,62,11
+AC2007_QF_KOR_IRN,South Korea,Iran,75,61,9
+AC2007_SF_IRQ_KOR,Iraq,South Korea,80,47,10
+AC2011_SF_JPN_KOR,Japan,South Korea,100,100,8
+AC2015_QF_IRQ_IRN,Iraq,Iran,75,42,17
+AC2015_QF_UAE_JPN,United Arab Emirates,Japan,86,57,15
+AC2019_R16_AUS_UZB,Australia,Uzbekistan,75,67,9
+AC2019_R16_VIE_JOR,Vietnam,Jordan,50,26,13
+AC2023_QF_QAT_UZB,Qatar,Uzbekistan,40,44,10
+AC2023_R16_IRN_SYR,Iran,Syria,0,,1
+AC2023_R16_KOR_KSA,Saudi Arabia,South Korea,50,38,4
+AC2023_R16_TJK_UAE,Tajikistan,United Arab Emirates,0,,1
+
+OVERALL reco-taker accuracy,70
+OVERALL pairwise accuracy,50

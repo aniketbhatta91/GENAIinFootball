@@ -1,0 +1,48 @@
+match_id,competition,home,away,reco_conversion_%,pairwise_%,n_with_outcome
+WC2022_F_ARG_FRA,FIFA World Cup 2022,Argentina,France,80,56,10
+WC2006_F_ITA_FRA,FIFA World Cup 2006,Italy,France,100,67,10
+WC2022_QF_CRO_BRA,FIFA World Cup 2022,Croatia,Brazil,75,58,8
+WC2022_R16_CRO_JPN,FIFA World Cup 2022,Croatia,Japan,25,19,8
+WC2022_R16_MAR_ESP,FIFA World Cup 2022,Morocco,Spain,100,83,6
+WC2018_R16_CRO_DEN,FIFA World Cup 2018,Croatia,Denmark,40,35,11
+WC2018_R16_RUS_ESP,FIFA World Cup 2018,Russia,Spain,60,16,10
+WC2018_R16_COL_ENG,FIFA World Cup 2018,Colombia,England,100,85,11
+WC2018_QF_RUS_CRO,FIFA World Cup 2018,Russia,Croatia,67,75,12
+UCL2005_F_LIV_MIL,UEFA Champions League 2005,Liverpool,AC Milan,50,40,9
+UCL2008_F_MUN_CHE,UEFA Champions League 2008,Manchester United,Chelsea,88,73,16
+UCL2012_F_BAY_CHE,UEFA Champions League 2012,Bayern Munich,Chelsea,40,4,11
+UCL2016_F_RMA_ATM,UEFA Champions League 2016,Real Madrid,Atlético Madrid,100,89,10
+WC2014_SF_ARG_NED,FIFA World Cup 2014,Argentina,Netherlands,50,12,8
+WC2014_QF_NED_CRC,FIFA World Cup 2014,Netherlands,Costa Rica,50,11,9
+WC2010_QF_URU_GHA,FIFA World Cup 2010,Uruguay,Ghana,100,75,9
+WC2006_QF_GER_ARG,FIFA World Cup 2006,Germany,Argentina,25,11,9
+WC2006_QF_ENG_POR,FIFA World Cup 2006,England,Portugal,50,62,9
+WC2026_R32_GER_PAR,FIFA World Cup 2026,Germany,Paraguay,33,27,13
+WC2002_R16_ESP_IRL,FIFA World Cup 2002,Spain,Republic of Ireland,20,12,10
+WC2002_QF_KOR_ESP,FIFA World Cup 2002,South Korea,Spain,75,12,9
+WC1998_R16_ARG_ENG,FIFA World Cup 1998,Argentina,England,60,29,10
+WC1998_QF_FRA_ITA,FIFA World Cup 1998,France,Italy,80,42,11
+WC1994_F_BRA_ITA,FIFA World Cup 1994,Brazil,Italy,60,40,10
+WC1990_SF_ARG_ITA,FIFA World Cup 1990,Argentina,Italy,80,50,10
+WC1990_SF_FRG_ENG,FIFA World Cup 1990,West Germany,England,75,39,9
+COPA2015_F_CHI_ARG,Copa América 2015,Chile,Argentina,67,40,7
+COPA2021_SF_ARG_COL,Copa América 2021,Argentina,Colombia,100,100,6
+COPA2024_QF_URU_BRA,Copa América 2024,Uruguay,Brazil,0,,2
+COPA2024_QF_ARG_ECU,Copa América 2024,Argentina,Ecuador,0,,1
+AFCON2021_F_SEN_EGY,Africa Cup of Nations 2021,Senegal,Egypt,100,,1
+AFCON2006_F_EGY_CIV,Africa Cup of Nations 2006,Egypt,Ivory Coast,0,,1
+UCL1984_F_LIV_ROM,European Cup 1984,Liverpool,Roma,75,64,9
+FACUP2005_F_ARS_MUN,FA Cup 2005 (England),Arsenal,Manchester United,100,91,12
+FACUP2006_F_LIV_WHU,FA Cup 2006 (England),Liverpool,West Ham United,50,38,8
+EFLCUP2016_F_MCI_LIV,EFL Cup 2016 (England),Manchester City,Liverpool,100,83,7
+SUPERCOPA2020_F_RMA_ATM,Supercopa de España 2020 (Spain),Real Madrid,Atlético Madrid,75,73,8
+OLY2016_F_BRA_GER,Olympic Games 2016 (Men),Brazil,Germany,80,15,11
+WWC2011_F_JPN_USA,FIFA Women's World Cup 2011,Japan,United States,25,34,8
+WC2022_QF_NED_ARG,FIFA World Cup 2022,Netherlands,Argentina,83,57,12
+WC2014_R16_BRA_CHI,FIFA World Cup 2014,Brazil,Chile,60,50,10
+WC2014_R16_CRC_GRE,FIFA World Cup 2014,Costa Rica,Greece,80,11,10
+WC2010_R16_PAR_JPN,FIFA World Cup 2010,Paraguay,Japan,100,94,9
+WC2006_R16_SUI_UKR,FIFA World Cup 2006,Switzerland,Ukraine,67,67,7
+
+OVERALL reco-taker accuracy,68
+OVERALL pairwise accuracy,47

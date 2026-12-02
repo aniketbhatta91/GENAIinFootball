@@ -41,7 +41,19 @@ DEFAULT_ANTHROPIC_MODEL = "claude-haiku-4-5-20251001"
 
 def _provider():
     """Return (name, api_key, base_url, model) for whichever LLM is configured.
-    Preference order: Anthropic (Claude) -> Groq -> OpenAI."""
+    Preference order: Anthropic (Claude) -> Groq -> OpenAI.
+    Override with LLM_PROVIDER=groq|anthropic|openai to force one provider and
+    ignore any stale keys from the other providers (e.g. an old ANTHROPIC_API_KEY)."""
+    force = (os.environ.get("LLM_PROVIDER") or "").strip().lower()
+    if force == "groq" and os.environ.get("GROQ_API_KEY"):
+        return ("groq", os.environ["GROQ_API_KEY"], GROQ_BASE_URL,
+                os.environ.get("GROQ_MODEL", DEFAULT_GROQ_MODEL))
+    if force == "openai" and os.environ.get("OPENAI_API_KEY"):
+        return ("openai", os.environ["OPENAI_API_KEY"], None,
+                os.environ.get("OPENAI_MODEL", DEFAULT_OPENAI_MODEL))
+    if force == "anthropic" and os.environ.get("ANTHROPIC_API_KEY"):
+        return ("anthropic", os.environ["ANTHROPIC_API_KEY"], ANTHROPIC_BASE_URL,
+                os.environ.get("ANTHROPIC_MODEL", DEFAULT_ANTHROPIC_MODEL))
     if os.environ.get("ANTHROPIC_API_KEY"):
         return ("anthropic", os.environ["ANTHROPIC_API_KEY"], ANTHROPIC_BASE_URL,
                 os.environ.get("ANTHROPIC_MODEL", DEFAULT_ANTHROPIC_MODEL))
